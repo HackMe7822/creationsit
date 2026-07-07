@@ -135,28 +135,38 @@ body{
 
 /* Save as PDF button */
 .save-btn{
-  position:fixed;bottom:28px;right:28px;z-index:999;
-  display:inline-flex;align-items:center;gap:8px;
+  position:fixed;bottom:32px;right:32px;z-index:999;
+  display:inline-flex;align-items:center;gap:10px;
   background:var(--ac);color:#fff;
-  font-family:var(--sans);font-size:14px;font-weight:600;
-  padding:12px 22px;border-radius:6px;border:none;cursor:pointer;
-  box-shadow:0 8px 28px rgba(40,189,255,.35);
-  transition:background .15s,transform .12s;
-  text-decoration:none;
+  font-family:var(--sans);font-size:15px;font-weight:700;
+  padding:14px 28px;border-radius:8px;border:none;cursor:pointer;
+  box-shadow:0 0 0 1px rgba(40,189,255,.4),0 12px 36px rgba(40,189,255,.45);
+  transition:background .15s,transform .12s,box-shadow .15s;
+  text-decoration:none;letter-spacing:.01em;
 }
-.save-btn:hover{background:var(--acl);color:#fff;transform:translateY(-1px)}
+.save-btn:hover{background:var(--acl);color:#fff;transform:translateY(-2px);box-shadow:0 0 0 1px rgba(122,220,255,.5),0 16px 44px rgba(40,189,255,.55)}
+.save-hint{
+  position:fixed;bottom:84px;right:32px;z-index:999;
+  font-family:var(--mono);font-size:10px;letter-spacing:.08em;
+  color:var(--mu);background:var(--bg1);
+  border:1px solid var(--bd);border-radius:4px;
+  padding:5px 10px;white-space:nowrap;
+}
+
 
 /* Print */
 @media print{
   html,body{background:#060f18!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   #bgc{display:none}
   .save-btn{display:none!important}
+  .save-hint{display:none!important}
   @page{size:A4;margin:0}
 }
 </style>
 
 <canvas id="bgc"></canvas>
-<button class="save-btn" onclick="window.print()">&#8595; Save as PDF</button>
+<div class="save-hint">Opens print dialog &rarr; Save as PDF</div>
+<button class="save-btn" onclick="window.print()">&#8595;&nbsp; Save as PDF</button>
 
 <div class="page">
 
