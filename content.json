@@ -76,6 +76,15 @@
       "footer": "Live on trading.creationsit.com"
     },
     {
+      "icon": "📝",
+      "title": "Exam Portal &amp; Lockdown Browser &mdash; Anti-Cheat Testing Platform",
+      "description": "End-to-end secure examination system built for enterprise proctored testing. A web-based exam portal (Node.js, SQLite) handles per-exam configurable pre-checks, tab-switch violation detection with a live approval workflow, session recordings, and support chat logs &mdash; paired with a companion Electron-based lockdown browser that locks the candidate's machine into a kiosk session, auto-terminates prohibited applications and processes, and self-updates in the field via a watchdog service that restores itself if tampered with.",
+      "stack": ["Node.js", "SQLite", "Electron", "electron-updater", "REST APIs", "Windows Services"],
+      "linkLabel": "",
+      "linkUrl": "",
+      "footer": "Enterprise exam proctoring, live in production"
+    },
+    {
       "icon": "🖥️",
       "title": "MeshCentral &mdash; Self-Hosted RMM Portal",
       "description": "Fully self-hosted remote management and monitoring server running MeshCentral on a personal Windows VM. Provides agent-based remote control, terminal access, file transfer, and device health monitoring — all tunnelled securely to the public internet via Cloudflare at <strong>remote.creationsit.com</strong>. Zero dependency on third-party RMM subscriptions.",
@@ -91,7 +100,7 @@
       "stack": ["PowerShell", "NSSM", "IIS", "Cloudflare", "SQL Server", "Windows Server"],
       "linkLabel": "",
       "linkUrl": "",
-      "footer": "install.ps1 — production-ready"
+      "footer": "Production-ready &middot; Fully automated"
     },
     {
       "icon": "🤖",
