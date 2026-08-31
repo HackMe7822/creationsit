@@ -153,16 +153,29 @@
       ]
     },
     {
-      "dateRange": "Jul 2021 &mdash; Dec 2023",
+      "dateRange": "Dec 2022 &mdash; Dec 2023",
+      "company": "Vertex Infosoft Solutions",
+      "location": "Mohali, India",
+      "badge": "Senior Technical Engineer",
+      "current": false,
+      "title": "Senior Technical Engineer",
+      "bullets": [
+        "Acted as L2/L3 escalation point for critical incidents and mentored junior engineers.",
+        "Coordinated release validation, regression testing, and UAT with Product and QA teams.",
+        "Managed defect and change lifecycle &mdash; tracking, CAB submissions, and impact assessments; reduced MTTR through better tracking."
+      ]
+    },
+    {
+      "dateRange": "Jul 2021 &mdash; Dec 2022",
       "company": "Vertex Infosoft Solutions",
       "location": "Mohali · SG &middot; AE &middot; NL",
-      "badge": "Sr. Tech Engineer &rarr; Assoc.",
+      "badge": "Technical Associate Engineer",
       "current": false,
-      "title": "Technical &amp; System Administration",
+      "title": "Technical Associate Engineer",
       "bullets": [
-        "Built and maintained Windows Server 2012&ndash;2022 estates; administered AD, Group Policy, DNS, DHCP, and Exchange migrations.",
-        "Azure and Entra ID administration with Azure AD Connect; led on-prem to Azure migrations (VMs, VNets, VPN, NSGs, storage).",
-        "On-site deployments and training in Singapore, Dubai, and the Netherlands for global maritime clients."
+        "Delivered Tier 1/2 support for enterprise marine software &mdash; PMS, SHEQ, Procurement, and vessel management systems.",
+        "Troubleshot software, network, and hardware issues for global clients, minimising vessel downtime.",
+        "Supported shipboard IT and VSAT/satellite connectivity; completed on-site deployments and training in Singapore, Dubai, and the Netherlands."
       ]
     }
   ],
