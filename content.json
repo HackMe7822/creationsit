@@ -24,11 +24,23 @@
   "hero": {
     "subtitle": "Azure &amp; Endpoint Specialist &mdash; securing<br>and automating enterprise IT at scale.",
     "tags": [
-      { "text": "AZ-104 Certified", "certKey": "az104" },
-      { "text": "MD-102 Certified", "certKey": "md102" },
-      { "text": "PowerShell &amp; Python" },
-      { "text": "Hyper-V &middot; VMware" },
-      { "text": "NinjaOne &middot; HaloPSA" }
+      {
+        "text": "AZ-104 Certified",
+        "certKey": "az104"
+      },
+      {
+        "text": "MD-102 Certified",
+        "certKey": "md102"
+      },
+      {
+        "text": "PowerShell &amp; Python"
+      },
+      {
+        "text": "Hyper-V &middot; VMware"
+      },
+      {
+        "text": "NinjaOne &middot; HaloPSA"
+      }
     ],
     "terminal": {
       "role": "Senior SysAdmin L3 / Escalation Eng.",
@@ -37,40 +49,145 @@
       "base": "Zirakpur, Punjab, India",
       "passport": "READY &middot; SG &middot; AE &middot; NL ✓",
       "services": [
-        { "name": "trading.creationsit.com", "url": "https://trading.creationsit.com" },
-        { "name": "remote.creationsit.com", "url": "https://remote.creationsit.com" },
-        { "name": "creationsit.com", "url": "https://creationsit.com" }
+        {
+          "name": "trading.creationsit.com",
+          "url": "https://trading.creationsit.com"
+        },
+        {
+          "name": "remote.creationsit.com",
+          "url": "https://remote.creationsit.com"
+        },
+        {
+          "name": "creationsit.com",
+          "url": "https://creationsit.com"
+        }
       ]
     }
   },
   "stats": [
-    { "value": 5, "suffix": "+", "label": "Years Experience" },
-    { "value": 92, "suffix": "%", "label": "KPI Scorecard" },
-    { "value": 0, "suffix": "", "label": "Client Escalations" },
-    { "value": 3, "suffix": "", "label": "Countries On-Site" }
+    {
+      "value": 8,
+      "suffix": "+",
+      "label": "Years Experience"
+    },
+    {
+      "value": 92,
+      "suffix": "%",
+      "label": "KPI Scorecard"
+    },
+    {
+      "value": 0,
+      "suffix": "",
+      "label": "Client Escalations"
+    },
+    {
+      "value": 3,
+      "suffix": "",
+      "label": "Countries On-Site"
+    }
   ],
-  "about": "Senior System Administrator with <strong>5+ years</strong> securing and supporting <strong>Windows and Microsoft Azure</strong> environments for international clients across MSP and enterprise settings. Deep hands-on expertise spanning Windows Server, Active Directory, Hyper-V, Azure, Microsoft 365, networking, endpoint security, and backup/DR &mdash; backed by RMM/PSA tooling (<strong>NinjaOne, HaloPSA, ConnectWise</strong>) and automation in <strong>PowerShell and Python</strong>. Dual Microsoft Certified &mdash; <strong>Azure Administrator (AZ-104)</strong> and <strong>Microsoft 365 Endpoint Administrator (MD-102)</strong> &mdash; with international on-site delivery in Singapore, Dubai, and the Netherlands.",
-  "coverBlurb": "Senior System Administrator with <strong>5+ years</strong> securing and supporting\n    <strong>Windows Server and Microsoft Azure</strong> environments across MSP and enterprise\n    settings. Deep expertise spanning Active Directory, Hyper-V, Microsoft 365, Intune,\n    endpoint security, backup, and DR — with international on-site delivery in\n    <strong>Singapore, Dubai, and the Netherlands</strong>.\n    Automation-first via <strong>PowerShell and Python</strong>.\n    Dual Microsoft Certified and available for senior roles globally.",
+  "about": "<strong>Senior System Administrator and L3 Escalation Engineer</strong> with <strong>8+ years</strong> across technical support and IT infrastructure, including extensive delivery in <strong>managed service provider (MSP)</strong> environments. Provides L2/L3 support to multiple international client environments, troubleshooting <strong>Windows, Microsoft 365, networking, cloud, and infrastructure</strong> issues end to end.<br><br>Deep hands-on expertise spanning <strong>Windows Server, Active Directory, Hyper-V, Azure</strong>, and <strong>Microsoft 365</strong> &mdash; Exchange Online, SharePoint Online, Microsoft Teams, OneDrive, <strong>Microsoft Entra ID</strong>, and <strong>Intune</strong> &mdash; with strong command of user and identity management, endpoint administration, <strong>Conditional Access, MFA</strong>, device enrollment, application deployment, networking, endpoint security, and backup/DR. Automation in <strong>PowerShell and Python</strong>, backed by RMM/PSA tooling (<strong>NinjaOne, HaloPSA, ConnectWise, Kaseya, Autotask</strong>) for monitoring, incident management, and service delivery.<br><br>Focused on more than just closing tickets &mdash; understanding each issue's <strong>impact on the client's business</strong>, communicating clearly, documenting the work properly, and following a disciplined troubleshooting and escalation process. Comfortable working independently, managing multiple priorities, and engaging directly with clients, with every issue verified carefully and every fix properly tested before a ticket is closed.<br><br>Dual Microsoft Certified &mdash; <strong>Azure Administrator (AZ-104)</strong> and <strong>Microsoft 365 Endpoint Administrator (MD-102)</strong> &mdash; with international on-site delivery in <strong>Singapore, Dubai, and the Netherlands</strong>.",
+  "coverBlurb": "<strong>Senior System Administrator and L3 Escalation Engineer</strong> with <strong>8+ years</strong> across technical support and IT infrastructure, including extensive delivery in <strong>managed service provider (MSP)</strong> environments. Provides L2/L3 support to multiple international client environments, troubleshooting <strong>Windows, Microsoft 365, networking, cloud, and infrastructure</strong> issues end to end.<br><br>Deep hands-on expertise spanning <strong>Windows Server, Active Directory, Hyper-V, Azure</strong>, and <strong>Microsoft 365</strong> &mdash; Exchange Online, SharePoint Online, Microsoft Teams, OneDrive, <strong>Microsoft Entra ID</strong>, and <strong>Intune</strong> &mdash; with strong command of user and identity management, endpoint administration, <strong>Conditional Access, MFA</strong>, device enrollment, application deployment, networking, endpoint security, and backup/DR. Automation in <strong>PowerShell and Python</strong>, backed by RMM/PSA tooling (<strong>NinjaOne, HaloPSA, ConnectWise, Kaseya, Autotask</strong>) for monitoring, incident management, and service delivery.<br><br>Focused on more than just closing tickets &mdash; understanding each issue's <strong>impact on the client's business</strong>, communicating clearly, documenting the work properly, and following a disciplined troubleshooting and escalation process. Comfortable working independently, managing multiple priorities, and engaging directly with clients, with every issue verified carefully and every fix properly tested before a ticket is closed.<br><br>Dual Microsoft Certified &mdash; <strong>Azure Administrator (AZ-104)</strong> and <strong>Microsoft 365 Endpoint Administrator (MD-102)</strong> &mdash; with international on-site delivery in <strong>Singapore, Dubai, and the Netherlands</strong>.",
   "coverTitle": "Azure &amp; Endpoint Specialist &nbsp;&middot;&nbsp; MSP Escalation Engineer",
   "coverBadges": [
-    { "text": "AZ-104 Azure Administrator", "colorClass": "b-az" },
-    { "text": "MD-102 Endpoint Administrator", "colorClass": "b-md" },
-    { "text": "NinjaOne Certified Automation Specialist", "colorClass": "b-ni" }
+    {
+      "text": "AZ-104 Azure Administrator",
+      "colorClass": "b-az"
+    },
+    {
+      "text": "MD-102 Endpoint Administrator",
+      "colorClass": "b-md"
+    },
+    {
+      "text": "NinjaOne Certified Automation Specialist",
+      "colorClass": "b-ni"
+    }
   ],
   "skills": [
-    { "category": "Cloud &amp; Infrastructure", "chips": ["Microsoft Azure", "Entra ID", "Azure AD Connect", "AVD", "Windows Server", "Active Directory", "Hyper-V", "VMware"] },
-    { "category": "Microsoft 365", "chips": ["Exchange Online", "Intune", "SharePoint", "Entra ID", "Rippling MDM", "Apple Business Mgr"] },
-    { "category": "Security &amp; Backup", "chips": ["SentinelOne", "FortiGate", "DNSFilter", "Inky", "Veeam B&amp;R", "Azure Backup", "Datto"] },
-    { "category": "Automation &amp; Dev", "chips": ["PowerShell", "Python", "n8n", "REST APIs", "Git", "SQL Server"] },
-    { "category": "RMM / PSA / ITSM", "chips": ["NinjaOne", "HaloPSA", "ConnectWise", "ServiceNow", "JIRA", "Datto RMM"] },
-    { "category": "Hosting &amp; DNS", "chips": ["Cloudflare", "IIS", "cPanel / Plesk", "SPF / DKIM / DMARC", "SSL / TLS", "Azure App Services"] }
+    {
+      "category": "Cloud &amp; Infrastructure",
+      "chips": [
+        "Microsoft Azure",
+        "Entra ID",
+        "Azure AD Connect",
+        "AVD",
+        "Windows Server",
+        "Active Directory",
+        "Hyper-V",
+        "VMware"
+      ]
+    },
+    {
+      "category": "Microsoft 365",
+      "chips": [
+        "Exchange Online",
+        "Intune",
+        "SharePoint",
+        "Entra ID",
+        "Rippling MDM",
+        "Apple Business Mgr"
+      ]
+    },
+    {
+      "category": "Security &amp; Backup",
+      "chips": [
+        "SentinelOne",
+        "FortiGate",
+        "DNSFilter",
+        "Inky",
+        "Veeam B&amp;R",
+        "Azure Backup",
+        "Datto"
+      ]
+    },
+    {
+      "category": "Automation &amp; Dev",
+      "chips": [
+        "PowerShell",
+        "Python",
+        "n8n",
+        "REST APIs",
+        "Git",
+        "SQL Server"
+      ]
+    },
+    {
+      "category": "RMM / PSA / ITSM",
+      "chips": [
+        "NinjaOne",
+        "HaloPSA",
+        "ConnectWise",
+        "ServiceNow",
+        "JIRA",
+        "Datto RMM"
+      ]
+    },
+    {
+      "category": "Hosting &amp; DNS",
+      "chips": [
+        "Cloudflare",
+        "IIS",
+        "cPanel / Plesk",
+        "SPF / DKIM / DMARC",
+        "SSL / TLS",
+        "Azure App Services"
+      ]
+    }
   ],
   "projects": [
     {
       "icon": "📈",
       "title": "AngelBot &mdash; Algorithmic Trading System",
       "description": "Multi-market paper trading bot covering India NSE (Angel One), US equities (Alpaca), and Crypto (Binance). Full signal pipeline, risk controls, stop-loss, profit/loss timers, and a real-time web portal with log streaming and API key management. Deployed as 4 Windows services via NSSM with SQL Server persistence.",
-      "stack": ["Python", "FastAPI", "SQL Server", "NSSM", "IIS", "Cloudflare", "PowerShell"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQL Server",
+        "NSSM",
+        "IIS",
+        "Cloudflare",
+        "PowerShell"
+      ],
       "linkLabel": "Live Portal",
       "linkUrl": "https://trading.creationsit.com",
       "footer": "Live on trading.creationsit.com"
@@ -79,7 +196,14 @@
       "icon": "📝",
       "title": "Exam Portal &amp; Lockdown Browser &mdash; Anti-Cheat Testing Platform",
       "description": "End-to-end secure examination system built for enterprise proctored testing. A web-based exam portal (Node.js, SQLite) handles per-exam configurable pre-checks, tab-switch violation detection with a live approval workflow, session recordings, and support chat logs &mdash; paired with a companion Electron-based lockdown browser that locks the candidate's machine into a kiosk session, auto-terminates prohibited applications and processes, and self-updates in the field via a watchdog service that restores itself if tampered with.",
-      "stack": ["Node.js", "SQLite", "Electron", "electron-updater", "REST APIs", "Windows Services"],
+      "stack": [
+        "Node.js",
+        "SQLite",
+        "Electron",
+        "electron-updater",
+        "REST APIs",
+        "Windows Services"
+      ],
       "linkLabel": "",
       "linkUrl": "",
       "footer": "Enterprise exam proctoring, live in production"
@@ -88,7 +212,14 @@
       "icon": "🖥️",
       "title": "MeshCentral &mdash; Self-Hosted RMM Portal",
       "description": "Fully self-hosted remote management and monitoring server running MeshCentral on a personal Windows VM. Provides agent-based remote control, terminal access, file transfer, and device health monitoring — all tunnelled securely to the public internet via Cloudflare at <strong>remote.creationsit.com</strong>. Zero dependency on third-party RMM subscriptions.",
-      "stack": ["MeshCentral", "Node.js", "Cloudflare Tunnel", "Windows Server", "IIS", "SSL/TLS"],
+      "stack": [
+        "MeshCentral",
+        "Node.js",
+        "Cloudflare Tunnel",
+        "Windows Server",
+        "IIS",
+        "SSL/TLS"
+      ],
       "linkLabel": "Open RMM",
       "linkUrl": "https://remote.creationsit.com",
       "footer": "Live on remote.creationsit.com"
@@ -97,7 +228,14 @@
       "icon": "⚙️",
       "title": "VM Infrastructure &mdash; One-Click Deployment",
       "description": "PowerShell installer that provisions a fully working Windows VM from scratch in under 10 minutes: Python, SQL Server Express, Git, ODBC drivers, NSSM service wrappers, IIS reverse proxy, Cloudflare named-tunnel routing, and all four AngelBot services — fully automated, idempotent, and ready for bare-metal or Azure VM deployments.",
-      "stack": ["PowerShell", "NSSM", "IIS", "Cloudflare", "SQL Server", "Windows Server"],
+      "stack": [
+        "PowerShell",
+        "NSSM",
+        "IIS",
+        "Cloudflare",
+        "SQL Server",
+        "Windows Server"
+      ],
       "linkLabel": "",
       "linkUrl": "",
       "footer": "Production-ready &middot; Fully automated"
@@ -106,7 +244,14 @@
       "icon": "🤖",
       "title": "AI-Assisted MSP Automation",
       "description": "Built AI-driven workflows at Alaric Ventures using Claude and the Anthropic API &mdash; automating L1 ticket triage, generating client documentation, and scripting repetitive endpoint tasks. Integrated with HaloPSA and NinjaOne via REST APIs, orchestrated through n8n.",
-      "stack": ["Claude API", "Anthropic SDK", "n8n", "Python", "HaloPSA API", "NinjaOne API"],
+      "stack": [
+        "Claude API",
+        "Anthropic SDK",
+        "n8n",
+        "Python",
+        "HaloPSA API",
+        "NinjaOne API"
+      ],
       "linkLabel": "",
       "linkUrl": "",
       "footer": "Active at Alaric Ventures"

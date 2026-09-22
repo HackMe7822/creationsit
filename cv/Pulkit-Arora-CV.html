@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pulkit Arora — CV</title>
+<style>
+@font-face{font-family:Carlito;src:url(_creg.ttf) format("truetype");font-weight:400;font-style:normal;}
+@font-face{font-family:Carlito;src:url(_cbold.ttf) format("truetype");font-weight:700;font-style:normal;}
+
+:root{
+  --ink:#12223d; --navy:#0e2f54; --body:#354251; --muted:#6a7889;
+  --accent:#1c86c9; --cyan:#28bdff; --tile:#f3f8fc; --line:#e4ebf3; --rail:#cdd9e7;
+  --azb:#1f6fb2; --mdc:#12897e; --hpg:#2f9e5b; --aup:#7a5cc4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4;margin:0}
+body{font-family:Carlito,"Segoe UI",system-ui,Arial,sans-serif;color:var(--body);font-size:9pt;line-height:1.45;}
+
+/* header */
+.hdr{background:linear-gradient(135deg,#0b1e38,#123159);border-radius:12px;padding:18px 22px;color:#eaf3fb;display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.hdr h1{font-size:25pt;font-weight:700;letter-spacing:.14em;color:#fff;line-height:1}
+.hdr .role{margin-top:7px;font-size:9pt;font-weight:700;letter-spacing:.16em;color:var(--cyan);text-transform:uppercase}
+.hdr .contact{margin-top:11px;font-size:8pt;color:#cfe0ef;line-height:1.7;display:flex;flex-wrap:wrap;gap:3px 14px}
+.hdr .contact a{color:#cfe0ef;text-decoration:none}
+.seals{display:flex;flex-direction:column;gap:6px;flex-shrink:0;align-items:flex-end}
+.seal{font-size:7.5pt;font-weight:700;letter-spacing:.04em;color:#fff;border:1.4px solid;border-radius:20px;padding:3px 11px;white-space:nowrap}
+.seal.az{border-color:#4aa3e6;background:rgba(31,111,178,.35)}
+.seal.md{border-color:#3fbdb0;background:rgba(18,137,126,.32)}
+.seal.hp{border-color:#54c483;background:rgba(47,158,91,.3)}
+.seal.au{border-color:#a992e0;background:rgba(122,92,196,.32)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.stat{background:var(--tile);border:1px solid var(--line);border-radius:9px;padding:11px 12px;text-align:center}
+.stat .n{font-size:19pt;font-weight:700;color:var(--ink);line-height:1}
+.stat .n em{color:var(--accent);font-style:normal}
+.stat .l{margin-top:4px;font-size:6.7pt;font-weight:700;letter-spacing:.11em;color:var(--muted);text-transform:uppercase}
+
+/* section */
+.sec{margin-top:17px;break-inside:auto}
+.sec-h{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.sec-h .ic{width:15px;height:15px;border-radius:4px;background:var(--accent);flex-shrink:0}
+.sec-h h2{font-size:10.5pt;font-weight:700;letter-spacing:.17em;color:var(--navy);text-transform:uppercase;white-space:nowrap}
+.sec-h .rule{flex:1;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+
+/* profile */
+.profile p{margin-bottom:7px;text-align:justify;font-size:9pt;line-height:1.5}
+.profile p:last-child{margin-bottom:0}
+b,strong{font-weight:700;color:var(--navy)}
+
+/* experience */
+.exp{position:relative;padding-left:18px}
+.exp::before{content:"";position:absolute;left:4px;top:4px;bottom:4px;width:2px;background:var(--rail)}
+.job{position:relative;margin-bottom:12px;break-inside:avoid}
+.job:last-child{margin-bottom:0}
+.job::before{content:"";position:absolute;left:-18px;top:3px;width:9px;height:9px;border-radius:50%;background:#fff;border:2.4px solid var(--accent)}
+.job-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.job-top .co{font-size:10pt;font-weight:700;color:var(--ink)}
+.tag{font-size:6.6pt;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--accent);border-radius:4px;padding:1.5px 6px;text-transform:uppercase;vertical-align:middle;margin-left:7px}
+.pill{font-size:7.4pt;font-weight:700;color:#eaf3fb;background:#123159;border-radius:20px;padding:2.5px 10px;white-space:nowrap;flex-shrink:0}
+.meta{font-size:7.8pt;color:var(--muted);font-style:italic;margin-top:1px}
+.role2{font-size:8.8pt;font-weight:700;color:var(--accent);margin-top:5px}
+.subrole{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px}
+.subrole .t{font-size:8.6pt;font-weight:700;color:var(--navy)}
+.subrole .d{font-size:7.4pt;font-weight:700;color:#eaf3fb;background:#5a7288;border-radius:20px;padding:2px 9px;white-space:nowrap;flex-shrink:0}
+ul.b{list-style:none;margin-top:4px}
+ul.b li{position:relative;padding-left:12px;font-size:8.5pt;line-height:1.42;margin-bottom:2.5px}
+ul.b li::before{content:"";position:absolute;left:1px;top:5.5px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+
+/* projects */
+.proj{margin-bottom:9px;break-inside:avoid}
+.proj:last-child{margin-bottom:0}
+.proj-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.proj-top .pn{font-size:9pt;font-weight:700;color:var(--ink)}
+.proj-top .lnk{font-size:7.8pt;font-weight:700;color:var(--accent);white-space:nowrap;flex-shrink:0}
+.proj .d{font-size:8.4pt;line-height:1.4;margin-top:1px}
+.proj .tech{font-size:7.6pt;font-weight:700;color:var(--muted);margin-top:2px}
+
+/* competencies + tools */
+.comp-row{display:flex;gap:10px;align-items:flex-start;margin-bottom:7px}
+.comp-row .lab{flex:0 0 118px;font-size:7.6pt;font-weight:700;letter-spacing:.06em;color:var(--navy);text-transform:uppercase;padding-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:7.8pt;font-weight:700;color:var(--navy);background:var(--tile);border:1px solid var(--line);border-radius:5px;padding:2.5px 8px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 16px}
+.tgroup .tl{font-size:7.4pt;font-weight:700;letter-spacing:.07em;color:var(--accent);text-transform:uppercase;margin-bottom:2px}
+.tgroup .tt{font-size:8pt;line-height:1.4;color:var(--body)}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.cert{border:1px solid var(--line);border-left-width:3px;border-radius:8px;padding:9px 11px;break-inside:avoid}
+.cert.az{border-left-color:var(--azb)} .cert.md{border-left-color:var(--mdc)} .cert.hp{border-left-color:var(--hpg)}
+.cert .cc{font-size:11pt;font-weight:700}
+.cert.az .cc{color:var(--azb)} .cert.md .cc{color:var(--mdc)} .cert.hp .cc{color:var(--hpg)}
+.cert .ct{font-size:8pt;font-weight:700;color:var(--ink);margin-top:2px;line-height:1.3}
+.cert .cm{font-size:7.2pt;color:var(--muted);margin-top:3px;line-height:1.4}
+.rowline{display:flex;gap:9px;align-items:baseline;margin-top:9px;font-size:8pt}
+.rowline .k{font-size:6.8pt;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--accent);border-radius:4px;padding:2px 7px;text-transform:uppercase;flex-shrink:0}
+.rowline .v{color:var(--body)}
+
+/* education + footer */
+.edu-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}
+.edu-row:last-child{border-bottom:none}
+.edu-row .deg{font-size:8.8pt;font-weight:700;color:var(--ink)}
+.edu-row .inst{font-size:7.8pt;color:var(--muted)}
+.edu-row .yr{font-size:7.8pt;font-weight:700;color:var(--accent);white-space:nowrap}
+.foot{margin-top:12px;display:flex;flex-direction:column;gap:5px}
+.foot .fr{display:flex;gap:9px;align-items:baseline;font-size:8pt}
+.foot .k{font-size:6.8pt;font-weight:700;letter-spacing:.06em;color:#fff;background:#123159;border-radius:4px;padding:2px 8px;text-transform:uppercase;flex-shrink:0}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div>
+    <h1>PULKIT ARORA</h1>
+    <div class="role">Senior System Administrator (L3) · Azure &amp; Endpoint</div>
+    <div class="contact">
+      <span>pulkitarora.782@gmail.com</span><span>+91 78884 64822</span><span>Zirakpur, Punjab – 140603</span>
+      <a href="https://linkedin.com/in/pulkit-arora-51612a156">linkedin.com/in/pulkit-arora-51612a156</a>
+      <a href="https://creationsit.com">creationsit.com</a>
+    </div>
+  </div>
+  <div class="seals">
+    <span class="seal az">AZ-104</span>
+    <span class="seal md">MD-102</span>
+    <span class="seal hp">HPE Networking</span>
+    <span class="seal au">Automation</span>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="n">8<em>+</em></div><div class="l">Years Experience</div></div>
+  <div class="stat"><div class="n">90–92<em>%</em></div><div class="l">KPI Scorecard</div></div>
+  <div class="stat"><div class="n">0</div><div class="l">Client Escalations</div></div>
+  <div class="stat"><div class="n">3</div><div class="l">Countries On-Site</div></div>
+</div>
+
+<div class="sec profile">
+  <div class="sec-h"><span class="ic"></span><h2>Profile</h2><span class="rule"></span></div>
+  <p><b>Senior System Administrator (L3) and Escalation Engineer</b> with <b>8+ years</b> across technical support and IT infrastructure, spanning managed service provider (MSP) and enterprise environments and international clients. I lead <b>L2/L3 escalations</b> end to end — owning root-cause resolution within SLA across Windows, Microsoft 365, networking, cloud, and infrastructure — while keeping communication clear with the client and every change properly documented.</p>
+  <p>My core strength is <b>Microsoft 365 and identity administration</b> — Exchange Online, SharePoint Online, Teams, OneDrive, <b>Microsoft Entra ID</b>, and <b>Intune</b> — together with <b>Conditional Access, MFA</b>, device enrollment, application deployment, and hybrid identity. This sits on deep infrastructure experience across <b>Windows Server, Active Directory, Hyper-V</b>, and <b>Azure</b> (VMs, AVD, VPN gateways, storage, and Azure Backup), plus endpoint security, networking, and backup/DR. I automate wherever it saves time — primarily in <b>PowerShell and Python</b>, and increasingly with AI-assisted workflows.</p>
+  <p>Day to day I run service delivery through RMM and PSA platforms — <b>NinjaOne, HaloPSA, ConnectWise, Kaseya, and Autotask</b> — for monitoring, incident management, and clean ticket handling, with a track record of <b>zero reported escalations</b>. I care about more than closing tickets: understanding the <b>impact on the client's business</b>, verifying the issue carefully, and testing the fix before I close it. <b>Dual Microsoft Certified</b> (AZ-104, MD-102), with international on-site delivery experience in <b>Singapore, Dubai, and the Netherlands</b>.</p>
+</div>
+
+<div class="sec">
+  <div class="sec-h"><span class="ic"></span><h2>Experience</h2><span class="rule"></span></div>
+  <div class="exp">
+
+    <div class="job">
+      <div class="job-top"><div class="co">Alaric Ventures Pvt. Ltd.<span class="tag">MSP</span></div><span class="pill">Nov 2025 – Present</span></div>
+      <div class="meta">Mohali, India · On-Site · Current role</div>
+      <div class="role2">Senior System Administrator (L3) / Escalation Engineer</div>
+      <ul class="b">
+        <li>Lead L2/L3 escalations across multi-client MSP environments — Windows Server, AD, Hyper-V, Azure, Microsoft 365, networking, and endpoint security — driving root-cause resolution within SLA.</li>
+        <li>Serve as Ticket Expeditor and shift escalation owner, covering L1/L2 responsibilities and triaging queues across all client tenants.</li>
+        <li>Deploy and administer Veeam Backup &amp; Replication (VCSP/Pulse licensing, protection groups, agent-based and Hyper-V jobs, Azure Blob repositories) and Azure infrastructure — VMs, AVD, VPN gateways, storage, and Azure Backup.</li>
+        <li>Administer Microsoft 365, Exchange Online, Entra ID and hybrid identity, with device compliance via Intune, Rippling MDM, macOS, and Apple Business Manager.</li>
+        <li>Secure client networks with FortiGate, SentinelOne, DNSFilter and Inky; manage patching/scripting via NinjaOne and ConnectWise RMM; own DNS, SSL and mailflow (MX/SPF/DKIM/DMARC) plus hosting on cPanel, Plesk, IIS, and Azure App Services.</li>
+        <li>Run service delivery through HaloPSA and ConnectWise PSA with zero reported escalations; mentor L1/L2 engineers and interns, lead onboarding, and build AI-assisted automation with Claude and the Anthropic API.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><div class="co">Vertex Infosoft Solutions Pvt. Ltd.</div><span class="pill">Jul 2021 – Sep 2025</span></div>
+      <div class="meta">Mohali, India · 4 yrs 2 mos · progressed through 4 roles</div>
+
+      <div class="subrole"><span class="t">System Administration · Core Responsibilities</span><span class="d">Full tenure</span></div>
+      <ul class="b">
+        <li>Built and maintained Windows Server 2012–2022 estates — installs, upgrades, migrations, patching, and performance tuning.</li>
+        <li>Administered Active Directory, Group Policy (gpresult/RSOP), DNS and DHCP, including DC upgrades and replication fixes.</li>
+        <li>Delivered Exchange and Microsoft 365 migrations — mailbox moves, hybrid setups, mail-flow, and SMTP/SPF/DKIM/DMARC configuration.</li>
+        <li>Ran Azure and Entra ID administration with Azure AD Connect and led on-prem to Azure migrations (VMs, VNets, VPN, NSGs, storage, Backup); automated maintenance with PowerShell/Python and monitored via WSUS, Splunk, Datto RMM, and Nagios.</li>
+      </ul>
+
+      <div class="subrole"><span class="t">Resolution Analyst</span><span class="d">Mar 2025 – Sep 2025</span></div>
+      <ul class="b">
+        <li>Led incident management, problem resolution and root-cause analysis for global maritime IT systems, sustaining high uptime.</li>
+        <li>Partnered with DevOps, Product and Infrastructure teams on high-priority fixes, deployments, and stability improvements.</li>
+        <li>Drove preventive-maintenance strategies and monitoring via Splunk, ServiceNow and Grafana; documented SOPs and knowledge base.</li>
+      </ul>
+
+      <div class="subrole"><span class="t">Team Lead — Technical Engineer</span><span class="d">Dec 2023 – Mar 2025</span></div>
+      <ul class="b">
+        <li>Led a cross-functional support team — performance management, training, delegation, and escalation handling.</li>
+        <li>Oversaw upgrades, patch management and product integrations (ERP, PMS, SHEQ, Procurement) via Java and Swagger APIs.</li>
+        <li>Ran client requirement-gathering — stakeholder interviews, scoping, and translating business goals into technical deliverables.</li>
+        <li>Defined user stories, acceptance criteria and risk-based test scope; ensured SLA compliance and incident prioritisation.</li>
+      </ul>
+
+      <div class="subrole"><span class="t">Senior Technical Engineer</span><span class="d">Dec 2022 – Dec 2023</span></div>
+      <ul class="b">
+        <li>Acted as L2/L3 escalation point for critical incidents and mentored junior engineers.</li>
+        <li>Coordinated release validation, regression testing, and UAT with Product and QA teams.</li>
+        <li>Managed defect and change lifecycle — tracking, CAB submissions, and impact assessments; reduced MTTR through better tracking.</li>
+      </ul>
+
+      <div class="subrole"><span class="t">Technical Associate Engineer</span><span class="d">Jul 2021 – Dec 2022</span></div>
+      <ul class="b">
+        <li>Delivered Tier 1/2 support for enterprise marine software — PMS, SHEQ, Procurement, and vessel management systems.</li>
+        <li>Troubleshot software, network, and hardware issues for global clients, minimising vessel downtime.</li>
+        <li>Supported shipboard IT and VSAT/satellite connectivity; completed on-site deployments and training in Singapore, Dubai, and the Netherlands.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-h"><span class="ic"></span><h2>Key Projects</h2><span class="rule"></span></div>
+  <div class="proj">
+    <div class="proj-top"><span class="pn">AngelBot — Algorithmic Trading System</span><span class="lnk">↗ trading.creationsit.com</span></div>
+    <div class="d">Multi-market paper-trading bot spanning India NSE (Angel One), US equities (Alpaca) and crypto (Binance) — full signal pipeline, risk controls, stop-loss and P/L timers, and a real-time web portal with live log streaming and API-key management; deployed as four Windows services via NSSM with SQL Server persistence.</div>
+    <div class="tech">Python · FastAPI · SQL Server · NSSM · IIS · Cloudflare · PowerShell</div>
+  </div>
+  <div class="proj">
+    <div class="proj-top"><span class="pn">Exam Portal &amp; Lockdown Browser — Anti-Cheat Testing Platform</span></div>
+    <div class="d">Production end-to-end secure examination system for enterprise proctored testing — a web-based exam portal handling configurable per-exam pre-checks, tab-switch violation detection with a live approval workflow, session recordings and support chat logs, paired with a companion Electron lockdown browser that locks the candidate's machine into a kiosk, auto-terminates prohibited applications and processes, and self-updates in the field via a watchdog service that restores itself if tampered with.</div>
+    <div class="tech">Node.js · SQLite · Electron · electron-updater · REST APIs · Windows Services</div>
+  </div>
+  <div class="proj">
+    <div class="proj-top"><span class="pn">MeshCentral — Self-Hosted RMM Portal</span><span class="lnk">↗ remote.creationsit.com</span></div>
+    <div class="d">Fully self-hosted remote management and monitoring server (agent-based remote control, terminal, file transfer, device health) running on a Windows VM and securely tunnelled to the internet via Cloudflare — zero dependency on third-party RMM subscriptions.</div>
+    <div class="tech">MeshCentral · Node.js · Cloudflare Tunnel · Windows Server · IIS · SSL/TLS</div>
+  </div>
+  <div class="proj">
+    <div class="proj-top"><span class="pn">VM Infrastructure — One-Click Deployment</span></div>
+    <div class="d">PowerShell installer that provisions a fully working Windows VM from scratch in under 10 minutes — Python, SQL Server Express, Git, ODBC drivers, NSSM service wrappers, IIS reverse proxy and Cloudflare named-tunnel routing — idempotent and ready for bare-metal or Azure VM deployments.</div>
+    <div class="tech">PowerShell · NSSM · IIS · Cloudflare · SQL Server · Windows Server</div>
+  </div>
+  <div class="proj">
+    <div class="proj-top"><span class="pn">AI-Assisted MSP Automation</span></div>
+    <div class="d">AI-driven workflows built at Alaric Ventures with Claude and the Anthropic API — automating L1 ticket triage, generating client documentation and scripting repetitive endpoint tasks — integrated with HaloPSA and NinjaOne via REST APIs and orchestrated through n8n.</div>
+    <div class="tech">Claude API · Anthropic SDK · n8n · Python · HaloPSA API · NinjaOne API</div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-h"><span class="ic"></span><h2>Core Competencies</h2><span class="rule"></span></div>
+  <div class="comp-row"><div class="lab">Cloud &amp; Infra</div><div class="chips"><span class="chip">Microsoft Azure</span><span class="chip">Entra ID</span><span class="chip">Azure AD Connect</span><span class="chip">Windows Server</span><span class="chip">Active Directory</span><span class="chip">Hyper-V</span><span class="chip">VMware</span><span class="chip">Microsoft 365</span><span class="chip">Exchange</span></div></div>
+  <div class="comp-row"><div class="lab">Security &amp; Backup</div><div class="chips"><span class="chip">SentinelOne</span><span class="chip">FortiGate</span><span class="chip">DNSFilter</span><span class="chip">Veeam</span><span class="chip">Datto</span><span class="chip">Azure Backup</span></div></div>
+  <div class="comp-row"><div class="lab">Tooling &amp; Automation</div><div class="chips"><span class="chip">NinjaOne</span><span class="chip">HaloPSA</span><span class="chip">ConnectWise</span><span class="chip">Kaseya</span><span class="chip">Autotask</span><span class="chip">PowerShell</span><span class="chip">Python</span><span class="chip">n8n</span></div></div>
+  <div class="comp-row"><div class="lab">Development &amp; QA</div><div class="chips"><span class="chip">HTML / CSS / JS</span><span class="chip">SQL</span><span class="chip">Postman</span><span class="chip">Selenium</span><span class="chip">JMeter</span><span class="chip">REST / Swagger</span></div></div>
+</div>
+
+<div class="sec">
+  <div class="sec-h"><span class="ic"></span><h2>Tools &amp; Platforms</h2><span class="rule"></span></div>
+  <div class="tools">
+    <div class="tgroup"><div class="tl">RMM, PSA &amp; ITSM</div><div class="tt">NinjaOne, Datto RMM, ConnectWise RMM (Asio), HaloPSA, ConnectWise PSA, ServiceNow, JIRA, TopDesk, SupportPal</div></div>
+    <div class="tgroup"><div class="tl">Security &amp; Monitoring</div><div class="tt">SentinelOne, DNSFilter, Inky, FortiGate, Auvik, Zabbix, Splunk, Nagios, WSUS</div></div>
+    <div class="tgroup"><div class="tl">Cloud &amp; Infrastructure</div><div class="tt">Azure Portal, Entra ID, AVD, M365 Admin, Intune, Rippling MDM, Veeam B&amp;R, VCSP Pulse, Azure Backup</div></div>
+    <div class="tgroup"><div class="tl">Programming &amp; Scripting</div><div class="tt">Python, C, C++, Java, PowerShell</div></div>
+    <div class="tgroup"><div class="tl">Web &amp; Database</div><div class="tt">HTML, CSS, JavaScript, WordPress, MS SQL Server, RESTful APIs, Swagger, VS Code, Git</div></div>
+    <div class="tgroup"><div class="tl">Testing &amp; QA</div><div class="tt">Postman, Selenium, JMeter, Manual &amp; Regression Testing, UAT Coordination</div></div>
+    <div class="tgroup"><div class="tl">Hosting, DNS &amp; Mail</div><div class="tt">Cloudflare, GoDaddy, Namecheap, cPanel, Plesk, IIS, CDN, MX/SPF/DKIM/DMARC, SSL</div></div>
+    <div class="tgroup"><div class="tl">Marine IT</div><div class="tt">PMS, SHEQ, Procurement Systems, VSAT/Satellite, Shipboard IT Systems</div></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-h"><span class="ic"></span><h2>Certifications</h2><span class="rule"></span></div>
+  <div class="certs">
+    <div class="cert az"><div class="cc">AZ-104</div><div class="ct">Microsoft Certified: Azure Administrator Associate</div><div class="cm">Microsoft · Valid May 2026 – May 2027 · Credential ID: 51E5678377003449</div></div>
+    <div class="cert md"><div class="cc">MD-102</div><div class="ct">Microsoft 365 Certified: Endpoint Administrator Associate</div><div class="cm">Microsoft · Valid Jun 2026 – Jun 2027 · Credential ID: E87FB5925428C1BD</div></div>
+    <div class="cert hp"><div class="cc">HPE</div><div class="ct">Networking Concepts with Security</div><div class="cm">Hewlett Packard Enterprise · Networking Credential</div></div>
+  </div>
+  <div class="rowline"><span class="k">Also Certified</span><span class="v">NinjaOne Automation Specialist · NinjaOne Certified Technician (MSP) · HaloPSA Foundations P1 &amp; P2 · Claude 101 · AI Fluency · Claude Code</span></div>
+  <div class="rowline"><span class="k">In Progress</span><span class="v">AZ-500 Security Engineer · AZ-305 Solutions Architect · Microsoft Sentinel / SIEM · Docker &amp; Kubernetes</span></div>
+</div>
+
+<div class="sec">
+  <div class="sec-h"><span class="ic"></span><h2>Education</h2><span class="rule"></span></div>
+  <div class="edu-row"><div><div class="deg">B.Tech — Computer Science</div><div class="inst">Sri Sukhmani Institute of Engineering &amp; Technology, Dera Bassi</div></div><div class="yr">2016 – 2019</div></div>
+  <div class="edu-row"><div><div class="deg">Diploma — Computer Science Engineering</div><div class="inst">Sri Sukhmani Institute, Dera Bassi</div></div><div class="yr">2013 – 2016</div></div>
+  <div class="edu-row"><div><div class="deg">Matriculation (Class X) — CBSE Board</div><div class="inst">Manav Mangal School, Panchkula</div></div><div class="yr">2013</div></div>
+  <div class="foot">
+    <div class="fr"><span class="k">Languages</span><span>English · Hindi (Professional Working Proficiency)</span></div>
+    <div class="fr"><span class="k">Availability</span><span>Open to relocation — India or overseas · Passport ready · On-site delivery: Singapore, Dubai, Netherlands</span></div>
+  </div>
+</div>
+
+</body>
+</html>
