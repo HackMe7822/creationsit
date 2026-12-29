@@ -331,7 +331,7 @@
       "colorClass": "c-az",
       "title": "Azure Administrator Associate",
       "issuer": "Microsoft",
-      "validity": "Valid May 2026 &ndash; May 2027",
+      "validity": "Valid May 2026 &ndash; May 2028",
       "image": "images/cert-az104.jpg",
       "verifyUrl": "https://learn.microsoft.com/en-us/users/pulkitarora-8771/credentials/certification/azure-administrator?tab=credentials-tab",
       "progress": ""
@@ -342,7 +342,7 @@
       "colorClass": "c-md",
       "title": "Endpoint Administrator Associate",
       "issuer": "Microsoft 365",
-      "validity": "Valid Jun 2026 &ndash; Jun 2027",
+      "validity": "Valid Jun 2026 &ndash; Jun 2028",
       "image": "images/cert-md102.jpg",
       "verifyUrl": "https://learn.microsoft.com/en-us/users/pulkitarora-8771/credentials/certification/modern-desktop?tab=credentials-tab",
       "progress": ""
